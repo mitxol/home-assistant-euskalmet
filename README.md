@@ -23,7 +23,7 @@ de Euskalmet y Open Data Euskadi.
 > como fuente de datos; no convierte esta integración en un proyecto oficial de
 > Euskalmet ni de Weather Radar Card.
 
-> Versión `2.12.8`. [Cambios de esta versión](CAMBIOS-2.12.8.md).
+> Versión `2.13.0`. [Cambios de esta versión](CAMBIOS-2.13.0.md).
 
 ## Funciones
 

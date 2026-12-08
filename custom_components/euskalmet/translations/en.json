@@ -297,5 +297,22 @@
         "name": "Weather"
       }
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Choose forecast municipality",
+        "description": "Station **{station}** will keep providing the current observations. Choose the municipality for the daily and hourly forecast, or keep the station's automatic municipality. Alerts and the other sensors stay linked to the station.",
+        "data": {
+          "forecast_location": "Forecast municipality"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The Euskalmet credentials are not valid. Update them from the integration.",
+      "cannot_connect": "Could not load the Euskalmet catalogue. Press Submit to try again.",
+      "no_forecast_locations": "The catalogue has no forecast municipalities. Press Submit to try again.",
+      "location_not_available": "The selected municipality is no longer available. Choose one from the catalogue."
+    }
   }
 }

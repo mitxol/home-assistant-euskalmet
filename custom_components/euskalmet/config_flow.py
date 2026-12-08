@@ -406,12 +406,13 @@ class EuskalmetOptionsFlow(config_entries.OptionsFlowWithReload):
                 )
             errors[CONF_FORECAST_LOCATION] = "location_not_available"
 
-        use_eu = str(self.hass.config.language).lower().startswith("eu")
-        automatic = (
-            "Estazioaren udalerria (automatikoa)"
-            if use_eu
-            else "Municipio de la estación (automático)"
-        )
+        language = str(self.hass.config.language).lower()
+        if language.startswith("eu"):
+            automatic = "Estazioaren udalerria (automatikoa)"
+        elif language.startswith("en"):
+            automatic = "Station municipality (automatic)"
+        else:
+            automatic = "Municipio de la estación (automático)"
         options = [SelectOptionDict(value=STATION_FORECAST, label=automatic)]
         options.extend(
             SelectOptionDict(

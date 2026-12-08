@@ -97,15 +97,19 @@ localmente mediante RS256 en la instalación de Home Assistant del usuario.
 
 ## Instalación mediante HACS
 
-Hasta que la integración entre en el catálogo predeterminado:
+Euskalmet está en el catálogo predeterminado de HACS:
 
-1. Abre HACS y entra en **Integraciones**.
-2. Abre el menú de tres puntos y selecciona **Repositorios personalizados**.
-3. Añade `https://github.com/mitxol/home-assistant-euskalmet` como
-   **Integration**.
-4. Instala Euskalmet y reinicia Home Assistant.
-5. Ve a **Ajustes > Dispositivos y servicios > Añadir integración** y busca
+[![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mitxol&repository=home-assistant-euskalmet&category=integration)
+
+1. Abre HACS, busca **Euskalmet** e instálala. También puedes usar el botón
+   de arriba.
+2. Reinicia Home Assistant.
+3. Ve a **Ajustes > Dispositivos y servicios > Añadir integración** y busca
    **Euskalmet**.
+
+Si la añadiste antes como repositorio personalizado, no hace falta hacer nada:
+HACS la reconoce como la del catálogo. Puedes quitarla de **Repositorios
+personalizados** si quieres.
 
 ## Instalación manual
 
